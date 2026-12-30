@@ -1,0 +1,24 @@
+Input or line item,Unit,Illustrative example,Your project or Quote A,Quote B,Notes
+Deck length,m,5,,,Rectangular example only
+Deck width,m,4,,,Rectangular example only
+Surface area,m2,20,,,Length times width
+Nominal stock board width,m,0.145,,,Verify selected product
+Nominal stock board length,m,5.4,,,Verify selected product
+Nominal uncut board area,m2,0.783,,,Width multiplied by length
+Area-only estimated boards,Boards,26,,,Round area divided by nominal board area upward; not a final order
+Rows at nominal width only,Rows,28,,,Round deck width divided by board width upward; excludes gaps and edges
+Stock lengths for illustrative 5m rows,Boards,28,,,One 5.4m board per row before actual layout changes
+Approved installation spacing and joint plan,Document,,,,Get product-specific approved layout
+Final field board quantity,Boards,,,,Supplier-reviewed cut plan including waste
+Spare boards,Boards,,,,Assess replacement needs
+Edge and fascia materials,AUD,,,,Itemised quote
+Main decking boards,AUD,,,,Itemised quote
+Approved fasteners and accessories,AUD,,,,Itemised quote
+Supporting structure and preparation,AUD,,,,Qualified professional quote
+Removal and disposal,AUD,,,,If applicable
+Installation labour,AUD,,,,Scope and professional requirements
+Approvals and professional services,AUD,,,,If applicable
+Delivery and handling,AUD,,,,Confirm arrangements
+GST,AUD,,,,Use same tax basis for both quotes
+Total comparable project cost,AUD,,,,Add applicable itemised costs once
+Exclusions and warranty,Text,,,,Document scope and terms
